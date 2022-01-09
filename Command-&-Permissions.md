@@ -13,3 +13,4 @@
 | /banners alphabet               | number           | Open alphabet & number banner creator.                  | bannerz.menu.alphabet   |
 |                                 |                  | Get commandblock from the menu.                         | bannerz.getcommandblock |
 |                                 |                  | Get shield from the menu.                               | bannerz.getshield       |
+|                                 |                  | Edit banners in the world with shift-right-click.       | bannerz.interact        |
