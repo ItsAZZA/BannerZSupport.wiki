@@ -11,6 +11,6 @@
 | /banners playerlibrary <player> | player, pl       | Open a player banner library.                           | bannerz.menu.player     |
 | /banners mine                   | mybanners, my    | Open your personal banner libary                        | bannerz.menu.own        |
 | /banners alphabet               | number           | Open alphabet & number banner creator.                  | bannerz.menu.alphabet   |
-|                                 |                  | Get commandblock from the menu.                         | bannerz.getcommandblock |
-|                                 |                  | Get shield from the menu.                               | bannerz.getshield       |
+|                                 |                  | Get commandblock from the menu.                         | bannerz.get.commandblock|
+|                                 |                  | Get shield from the menu.                               | bannerz.get.shield      |
 |                                 |                  | Edit banners in the world with shift-right-click.       | bannerz.interact        |
